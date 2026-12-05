@@ -102,3 +102,8 @@ ENV/
 # Emacs Backup Files
 *~
 .DS_Store
+# Revisión IA (Gemini): archivos temporales del workflow
+.gemini/context.json
+.gemini/settings.json
+.gemini/telemetry.log
+gha-creds-*.json
